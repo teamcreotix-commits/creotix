@@ -1,0 +1,56 @@
+<svg width="1200" height="675" viewBox="0 0 1200 675" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bgGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#1e293b;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#0f172a;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#1e293b;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="codeGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#3b82f6;stop-opacity:0.1" />
+      <stop offset="100%" style="stop-color:#8b5cf6;stop-opacity:0.1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Background -->
+  <rect width="1200" height="675" fill="url(#bgGradient)"/>
+  
+  <!-- Code-like grid pattern -->
+  <g opacity="0.3">
+    <line x1="0" y1="100" x2="1200" y2="100" stroke="#60a5fa" stroke-width="1" opacity="0.2"/>
+    <line x1="0" y1="200" x2="1200" y2="200" stroke="#60a5fa" stroke-width="1" opacity="0.2"/>
+    <line x1="0" y1="300" x2="1200" y2="300" stroke="#60a5fa" stroke-width="1" opacity="0.2"/>
+    <line x1="0" y1="400" x2="1200" y2="400" stroke="#60a5fa" stroke-width="1" opacity="0.2"/>
+    <line x1="0" y1="500" x2="1200" y2="500" stroke="#60a5fa" stroke-width="1" opacity="0.2"/>
+    <line x1="0" y1="600" x2="1200" y2="600" stroke="#60a5fa" stroke-width="1" opacity="0.2"/>
+  </g>
+  
+  <!-- Vertical lines -->
+  <g opacity="0.2">
+    <line x1="100" y1="0" x2="100" y2="675" stroke="#60a5fa" stroke-width="1"/>
+    <line x1="300" y1="0" x2="300" y2="675" stroke="#60a5fa" stroke-width="1"/>
+    <line x1="500" y1="0" x2="500" y2="675" stroke="#60a5fa" stroke-width="1"/>
+    <line x1="700" y1="0" x2="700" y2="675" stroke="#60a5fa" stroke-width="1"/>
+    <line x1="900" y1="0" x2="900" y2="675" stroke="#60a5fa" stroke-width="1"/>
+    <line x1="1100" y1="0" x2="1100" y2="675" stroke="#60a5fa" stroke-width="1"/>
+  </g>
+  
+  <!-- Code brackets and symbols -->
+  <g opacity="0.15" fill="#60a5fa">
+    <text x="150" y="150" font-family="monospace" font-size="60" font-weight="bold">{</text>
+    <text x="1050" y="525" font-family="monospace" font-size="60" font-weight="bold">}</text>
+    <text x="400" y="250" font-family="monospace" font-size="40">&lt;/&gt;</text>
+    <text x="750" y="350" font-family="monospace" font-size="40">&lt;/&gt;</text>
+  </g>
+  
+  <!-- Geometric shapes -->
+  <circle cx="200" cy="450" r="40" fill="#3b82f6" opacity="0.1"/>
+  <circle cx="1000" cy="200" r="50" fill="#8b5cf6" opacity="0.1"/>
+  <rect x="800" y="480" width="80" height="80" fill="#3b82f6" opacity="0.1" transform="rotate(45 840 520)"/>
+  
+  <!-- Hexagonal pattern -->
+  <g opacity="0.1" fill="#60a5fa">
+    <polygon points="500,100 540,120 540,160 500,180 460,160 460,120"/>
+    <polygon points="650,380 690,400 690,440 650,460 610,440 610,400"/>
+  </g>
+</svg>
+
